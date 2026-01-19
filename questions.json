@@ -1,0 +1,261 @@
+{
+  "questions": [
+    {
+      "q": "Em hãy cho biết thu thập dữ liệu là gi?",
+      "options": ["Luôn cập nhật thiết bị với phần mềm mới nhất", "Đặt mật khẩu mạnh cho tài khoản người dùng", "Thu thập và ghi lại thông tin từ nhiều nguồn khác nhau", "Sử dụng phần mềm diệt virus trên máy tính"],
+      "a": "Thu thập và ghi lại thông tin từ nhiều nguồn khác nhau"
+    },
+    {
+      "q": "Em hãy cho biết, khi nào em cần xin phép chụp ảnh ai đó?",
+      "options": ["Không bao giờ, việc chụp ảnh ai đó mà không được phép luôn là điều bình thường", "Chỉ khi người đó là người nổi tiếng", "Chỉ khi người đó là thành viên trong gia đình", "Luôn luôn, bất kể người đó là ai"],
+      "a": "Luôn luôn, bất kể người đó là ai"
+    },
+    {
+      "q": "Em hãy cho biết, công nghệ thu thập dữ liệu là gì?",
+      "options": ["Một công cụ giúp người dùng cộng tác trong các dự án", "Một phương pháp lưu trữ thông tin cá nhân trên ổ cứng", "Một cách để theo dõi và thu thập dữ liệu từ nhiều nguồn khác nhau bằng công nghệ", "Một loại trò chơi máy tính thu thập thông tin người chơi"],
+      "a": "Một cách để theo dõi và thu thập dữ liệu từ nhiều nguồn khác nhau bằng công nghệ"
+    },
+    {
+      "q": "Em hãy cho biết, Iựa chọn nào là hành động hợp lý khi sử dụng thiết bị điện tử?",
+      "options": ["Sử dụng thiết bị bao lâu tùy thích mà không bị giới hạn thời gian", "Chỉ sử dụng công nghệ vào ban đêm", "Nghỉ giải lao và giới hạn thời gian sử dụng thiết bị", "Đừng bao giờ sử dụng công nghệ"],
+      "a": "Nghỉ giải lao và giới hạn thời gian sử dụng thiết bị"
+    },
+    {
+      "type": "true-false-table",
+      "q": "Với mỗi phát biểu về việc đăng ảnh người khác lên mạng xã hội, em hãy chọn Có nếu việc đó cần được hỗ trợ hoặc người giám hộ của họ cho phép hoặc chọn Không nếu không cần.",
+      "instruction": "Với mỗi phát biểu về việc đăng ảnh người khác lên mạng xã hội, em hãy chọn Có nếu việc đó cần được hỗ trợ hoặc người giám hộ của họ cho phép hoặc chọn Không nếu không cần.",
+      "trueLabel": "Có",
+      "falseLabel": "Không",
+      "situations": [
+        {
+          "text": "Một nhân viên muốn đăng hình về một em bé sơ sinh tại nhà trẻ",
+          "answer": true
+        },
+        {
+          "text": "Một tài xế xe buýt muốn đăng hình về một em học sinh cấp một trên xe buýt",
+          "answer": true
+        },
+        {
+          "text": "Một y tá muốn đăng ảnh về một bệnh nhân tại một bệnh viện",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "type": "multiple-choice",
+      "q": "Em hãy cho biết, những tác hại nào có thể xảy ra nếu em xem màn hình quá lâu?",
+      "requiredCount": 2,
+      "options": ["Tăng cân", "Rút lui khỏi công nghệ (Technology Withdrawal)", "Suy giảm thính giác", "Khó ngủ"],
+      "a": ["Tăng cân", "Khó ngủ"]
+    },
+    {
+      "q": "Em hãy cho biết, tùy chọn nào là hành động giúp quản lý dấu chân kỹ thuật số (Digital Footprint) của riêng em?",
+      "options": ["Yêu cầu mọi người không đăng bài trực tuyến về em", "Hãy đăng bài về người khác trước khi họ đăng bài về em", "Xóa mọi nội dung em tìm thấy trên trực tuyến về bản thân", "Chỉ sử dụng internet trong giờ học"],
+      "a": "Yêu cầu mọi người không đăng bài trực tuyến về em"
+    },
+    {
+      "q": "Có người đã đe dọa sẽ gây hại cho em trên một nền tảng mạng xã hội. Em nên làm gì trước tiên?",
+      "options": ["Trả lời với họ rằng: Hãy để tôi yên!", "Chụp ảnh màn hình", "Nói cho bạn thân của em", "Viết lại đoạn tin nhắn"],
+      "a": "Chụp ảnh màn hình"
+    },
+    {
+      "type": "true-false-table",
+      "q": "Với mỗi câu phát biểu về tác động tiêu cực của bắt nạt trực tuyến (Cyberbullying), em hãy chọn Đúng hoặc Sai.",
+      "instruction": "Với mỗi câu phát biểu về tác động tiêu cực của bắt nạt trực tuyến (Cyberbullying), em hãy chọn Đúng hoặc Sai.",
+      "trueLabel": "Có",
+      "falseLabel": "Không",
+      "situations": [
+        {
+          "text": "Nạn nhân có thể cảm thấy hoàn toàn bất lực",
+          "answer": false
+        },
+        {
+          "text": "Nạn nhân có thể thu mình lại",
+          "answer": true
+        },
+        {
+          "text": "Nạn nhân có thể bị căng thẳng về lâu dài",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "type": "true-false-table",
+      "q": "Em có tạo một Blog cho lớp, cho phép những người khác đăng ảnh lên. Với mỗi câu phát biểu về hình ảnh, hãy chọn Có nếu cần có sự cho phép trước khi đăng hình ảnh hoặc chọn Không nếu không cần.",
+      "instruction": "Em có tạo một Blog cho lớp, cho phép những người khác đăng ảnh lên. Với mỗi câu phát biểu về hình ảnh, hãy chọn Có nếu cần có sự cho phép trước khi đăng hình ảnh hoặc chọn Không nếu không cần.",
+      "trueLabel": "Có",
+      "falseLabel": "Không",
+      "situations": [
+        {
+          "text": "Ảnh chụp thầy cô và các phụ huynh tại một sự kiện công",
+          "answer": false
+        },
+        {
+          "text": "Ảnh của khối lớp 3",
+          "answer": true
+        },
+        {
+          "text": "Ảnh kỷ yếu của học sinh được chụp chuyên nghiệp",
+          "answer": true
+        },
+        {
+          "text": "Các hình ảnh của Creative Commons",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "q": "Em từng chia sẻ với một người bạn tên tài khoản và mật khẩu của một ứng dụng truyền phát phim. Em nhận ra rằng bây giờ người khác có thể xem được lịch sử xem phim của mình. Em muốn ngừng việc người khác có thể xem lịch sử xem phim của mình, em nên làm gì?",
+      "options": ["Kết nối ứng dụng với một mạng riêng ảo (VPN) khi xem phim", "Xóa lịch sử trình duyệt trên thiết bị của em", "Tải phần mềm chống virus trên thiết bị của em", "Đổi mật khẩu và không chia sẻ mật khẩu mới với bạn của em"],
+      "a": "Đổi mật khẩu và không chia sẻ mật khẩu mới với bạn của em"
+    },
+    {
+      "type": "true-false-table",
+      "q": "Với mỗi câu phát biểu, em hãy chọn Có nếu phát biểu đó thể hiện sự thay đổi hành vi vì bị bắt nạt trực tuyến hoặc chọn Không nếu không phải.",
+      "instruction": "Với mỗi câu phát biểu, em hãy chọn Có nếu phát biểu đó thể hiện sự thay đổi hành vi vì bị bắt nạt trực tuyến hoặc chọn Không nếu không phải.",
+      "trueLabel": "Có",
+      "falseLabel": "Không",
+      "situations": [
+        {
+          "text": "Nạn nhân có thể ngừng sử dụng mạng xã hội",
+          "answer": true
+        },
+        {
+          "text": "Nạn nhân có thể tham gia nhiều buổi họp mặt xã hội và sự kiện hơn",
+          "answer": false
+        },
+        {
+          "text": "Nạn nhân có thể cảm thấy khó tập trung vào việc học ở trường",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "type": "true-false-table",
+      "q": "Với mỗi phát biểu về việc chụp ảnh người khác, em hãy chọn Có nếu cần được họ cho phép hoặc chọn Không nếu không cần:",
+      "instruction": "Với mỗi phát biểu về việc chụp ảnh người khác, em hãy chọn Có nếu cần được họ cho phép hoặc chọn Không nếu không cần:",
+      "trueLabel": "Có",
+      "falseLabel": "Không",
+      "situations": [
+        {
+          "text": "Một đội điền kinh xuyên quốc gia đang chạy trên đường",
+          "answer": false
+        },
+        {
+          "text": "Một khách hàng trong phòng thử đồ tại một trung tâm mua sắm",
+          "answer": true
+        },
+        {
+          "text": "Một chiẽc xe hơi thể thao đắt tiền trong bãi đỗ xe",
+          "answer": false
+        }
+      ]
+      
+    },
+    {
+      "type": "true-false-table",
+      "q": "Rian vừa video trực tiếp khi đang đi du lịch với gia đình. Bài đăng nêu đăng cả địa điểm và số ngày đi chơi của cả gia đình. Em cần xác định các rủi ro liên quan đến bài đăng này. Với mỗi cẩu phát biểu về bài đăng, hãy chọn Đúng hoặc Sai.",
+      "instruction": "Rian vừa video trực tiếp khi đang đi du lịch với gia đình. Bài đăng nêu đăng cả địa điểm và số ngày đi chơi của cả gia đình. Em cần xác định các rủi ro liên quan đến bài đăng này. Với mỗi cẩu phát biểu về bài đăng, hãy chọn Đúng hoặc Sai.",
+      "trueLabel": "Đúng",
+      "falseLabel": "Sai",
+      "situations": [
+        {
+          "text": "Kẻ cắp có thể biết được rằng gia đình của Rian không có ở nhà và có thể đột nhập để ăn trộm",
+          "answer": true
+        },
+        {
+          "text": "Một tội phạm có thể chọn gia đình của Rian làm mục tiêu vì biết được vị trí chính xác của họ",
+          "answer": true
+        },
+        {
+          "text": "Một kẻ lừa đảo có thể theo dõi hoạt động gia đình của Rian và dùng thông tin đó vì lợi ích cá nhân",
+          "answer": true
+        }
+      ]
+    },
+    {
+      "type": "true-false-table",
+      "q": "Em có tạo một Blog cho lớp, cho phép những người khác đăng ảnh lên. Với mỗi câu phát biểu về hình ảnh, em hãy chọn Có nếu việc đó cần được cho phép hoặc chọn Không nếu không cần.",
+      
+      "instruction": "Em có tạo một Blog cho lớp, cho phép những người khác đăng ảnh lên. Với mỗi câu phát biểu về hình ảnh, em hãy chọn Có nếu việc đó cần được cho phép hoặc chọn Không nếu không cần.",
+      "trueLabel": "Có",
+      "falseLabel": "Không",
+      "situations": [
+        {
+          "text": "Một học sinh chụp ảnh giáo viên đang giảng bài",
+          "answer": true
+        },
+        {
+          "text": "Một phụ huynh muốn đăng ảnh về một đứa trẻ khác đến dự bữa tiệc sinh nhật",
+          "answer": true
+        },
+        {
+          "text": "Một học sinh quay video về cuộc thi thể thao ngoài trời",
+          "answer": false
+        }
+      ]
+    },
+    {
+      "q": "Em hãy cho biết, vì sao em nên ý thức về những phát biểu mình đăng trên mạng xã hội?",
+      "options": ["Dữ liệu em đăng có tác động đến điểm uy tín của em", "Các trang mạng xã hội thu thập dữ liệu và có thể lưu trữ rất lâu, kể cả nếu em đã xóa dữ liệu", "Các phát biểu của em cần phải đại diện cho thông tin thực tế và không được dựa trên ý kiẽn của chính em", "Việc đăng thông tin sai trên mạng xã hội là bất hợp pháp"],
+      "a": "Các trang mạng xã hội thu thập dữ liệu và có thể lưu trữ rất lâu, kể cả nếu em đã xóa dữ liệu"
+    },
+    {
+      "q": "Giáo viên vừa đăng một hình ảnh về em và các học sinh khác trên mạng xã hội. Em không muõn hình của mình có trên internet. Em nên làm gì trước tiên?",
+      "options": ["Thuê một luật sư", "Yêu cầu giáo viên xóa hình", "Liên hệ với hiệu trưởng", "Chụp ảnh giáo viên và đăng trên trang của em"],
+      "a": "Yêu cầu giáo viên xóa hình"
+    },
+    {
+      "q": "Em nhận ra rằng mình đã đăng thông tin không phù hợp hoặc chia sẻ quá mức trên mạng. Em nên làm gì trước tiên?",
+      "options": ["Không làm gì", "Nói với cha mẹ", "Xoá nội dung đó", "Báo cáo với cảnh sát"],
+      "a": "Xoá nội dung đó"
+    },
+    {
+      "type": "true-false-table",
+      "q": "Với mỗi phát biểu, em hãy chọn Có nếu cần xin phép trước khi đăng ảnh hoặc chọn Không nếu không cần.",
+      "instruction": "Với mỗi phát biểu, em hãy chọn Có nếu cần xin phép trước khi đăng ảnh hoặc chọn Không nếu không cần.",
+      "trueLabel": "Có",
+      "falseLabel": "Không",
+      "situations": [
+        {
+          "text": "Em chụp ảnh những người hâm mộ ở một cuộc thi điền kinh",
+          "answer": false
+        },
+        {
+          "text": "Em chụp ảnh mình và bạn thân tại nhà của mình",
+          "answer": true
+        },
+        {
+          "text": "Em chụp ảnh mình và hai người bạn khác tại trung tâm mua sắm",
+          "answer": true
+        }
+      ]
+    },
+    
+    {
+      "type": "true-false-table",
+      "q": "Hãy chọn Có nếu câu phát biểu đó nói về ảnh hưởng của bắt nạt trực tuyến (Cyberbullying) hoặc chọn Không nếu không phải.",
+      "instruction": "Hãy chọn Có nếu câu phát biểu đó nói về ảnh hưởng của bắt nạt trực tuyến (Cyberbullying) hoặc chọn Không nếu không phải.",
+      "trueLabel": "Có",
+      "falseLabel": "Không",
+      "situations": [
+        {
+          "text": "Đạt điểm cao hơn ở trường",
+          "answer": false
+        },
+        {
+          "text": "Suy giảm lòng tự trọng",
+          "answer": true
+        },
+        {
+          "text": "Khó ngủ",
+          "answer": true
+        }
+      ]
+    }
+  ],
+
+
+"mysteryAnswer": "lên voi xuống chó"
+}
+

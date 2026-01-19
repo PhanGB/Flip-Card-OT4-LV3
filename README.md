@@ -1,1 +1,2 @@
-# Flip-Card-OT4-LV3
+# Flip-Card-Quiz-Game
+A simple flip-card game built with HTML and JavaScript, intended for teaching the IC3 course.
